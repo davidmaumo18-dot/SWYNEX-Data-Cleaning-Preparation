@@ -7,7 +7,7 @@ Source: https://archive.ics.uci.edu/dataset/352/online+retail
 | | Before | After |
 |---|---|---|
 | Rows | 541,909 | 522,712 |
-| Columns | 8 | 10 |
+| Columns | 8 | 11 |
 | Missing values | 136,534 | 0 |
 | Duplicate rows | 5,268 | 0 |
 
