@@ -23,12 +23,12 @@ Source: https://archive.ics.uci.edu/dataset/352/online+retail
 - **New column:** `TotalPrice = Quantity × UnitPrice`.
 
 ## Files
-- `cleaning.ipynb`: full cleaning code
-- `online_retail_clean.zip`: cleaned dataset
-- `online_retail_cancellations.zip`: cancelled orders
+- `SWYNEX Cleaning.ipynb`: full cleaning code with outputs
+- `SWYNEX Cleaning.py`: the same code as a script
+- `online_retail_clean_sample.csv`: first 10,000 rows of the cleaned data
+- `online_retail_clean.zip`: full cleaned dataset (522,712 rows)
 
 The raw file is not included because of its size. Download it from the UCI link above.
-
 ## Assumptions
 - Identical rows are treated as duplicate entries.
 - Guest checkouts are kept because they are real revenue.
